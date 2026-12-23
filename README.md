@@ -59,7 +59,14 @@ My focus is on **scalable, data-driven, fully automated** solutions that remove 
 
 ## 🔹 Selected Projects
 
-### 1. E-commerce Repricing & Inventory Pipeline
+### 1. WorkLedger: time tracker for work with coding agents (free beta)
+Turns Claude Code, Codex and OpenCode session logs into billable hours per client and task. Runs locally. Everyone who asks gets access.
+
+🔗 https://github.com/ltrix07/workledger-beta
+
+---
+
+### 2. E-commerce Repricing & Inventory Pipeline
 Async pipeline that synchronizes product data, pricing, and stock across marketplaces and pushes updates to Amazon via SP-API.
 - Processes 50,000+ records/day
 - Amazon SP-API integrations (inventory, products, orders)
@@ -71,7 +78,7 @@ Async pipeline that synchronizes product data, pricing, and stock across marketp
 
 ---
 
-### 2. AI Invoice Extraction Service
+### 3. AI Invoice Extraction Service
 Backend service that turns PDF invoices into structured JSON for reporting — a reusable, containerized API callable from multiple workflows.
 - FastAPI service with OpenAI-based extraction
 - Structured JSON output for downstream reporting
@@ -82,7 +89,7 @@ Backend service that turns PDF invoices into structured JSON for reporting — a
 
 ---
 
-### 3. Async Crypto Trading Bot
+### 4. Async Crypto Trading Bot
 Automated trading bot with rule-based risk management, deployed and running on a Linux server.
 - Async architecture, exchange API integration
 - Risk logic: ATR gating, position-size caps, stop-loss floors
@@ -93,7 +100,7 @@ Automated trading bot with rule-based risk management, deployed and running on a
 
 ---
 
-### 4. eBay Data Extraction Service
+### 5. eBay Data Extraction Service
 Asynchronous large-batch data extraction with resilient processing and structured export.
 - Parallel processing of large URL batches
 - Retry logic, rate limiting, data cleaning and validation
